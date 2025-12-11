@@ -1,0 +1,36 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+}
+.ndo {
+    border-radius: 15px;
+    box-shadow: 0 4px 8px black;
+    padding: 30px;
+    
+    text-align: center;
+}
+.Skill{
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 12px;
+    width: 60px;
+    text-align: left;
+    margin: 20px;
+}
+ #id{
+	 height: 100px;
+	 width: 100px;
+	 
+ }
+ 
+ 
+.Skill span {
+    margin-left: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    font-size: 18px;
+}

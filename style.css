@@ -1,0 +1,52 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+.profile-container {
+  background-color: blue ;	
+  color: black;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  height: auto;
+  margin: 40px auto;
+}
+
+.profile-container img {
+	width: 120px;
+	height: 120px;
+	object-fit: cover;
+	border-radius: 50%;
+	display: block;
+	margin: 0 auto 20px;
+}
+
+.info-label {
+  width: 100%;
+  display: inline-block;
+  color: black;
+  font-weight: bold;
+  border-radius: 15px;
+}
+
+.a {
+  display: inline-block;
+  background-color: #F0F8FF;
+  color: black;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-align: left;
+}
+
+.a:hover {
+  background-color: #F0FFF0;
+}
+
+.profile-info {
+  line-height: 1.5;
+  color: black;
+  margin-bottom: 10px; 
